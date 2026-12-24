@@ -8,7 +8,9 @@
 
 **مدیریت موجودی، فاکتور و گزارش‌های کسب‌وکار در یک محیط فارسی**
 
-Windows 10 & 11 · فارسی / RTL · Product version 1.9.4
+Windows 10 & 11 (x64) · فارسی / RTL
+
+[![Latest stable Windows release](https://img.shields.io/github/v/release/codiatorstudio/anbarkhan-releases?display_name=tag&label=Latest%20release&color=1878D1)](https://github.com/codiatorstudio/anbarkhan-releases/releases/latest)
 
 [Website / وب‌سایت](https://anbarkhan.ir) · [Downloads / دانلود](docs/DOWNLOADS.md) · [User guide / راهنما](docs/GETTING_STARTED.md) · [Support / پشتیبانی](SUPPORT.md)
 
@@ -18,11 +20,23 @@ Windows 10 & 11 · فارسی / RTL · Product version 1.9.4
 
 ---
 
-**[Download AnbarKhan 1.9.4 / دانلود انبارخوان ۱.۹.۴](https://github.com/codiatorstudio/anbarkhan-releases/releases/tag/v1.9.4)**
+**[دانلود آخرین نسخه پایدار ویندوز و مشاهده تغییرات / Download the latest stable release and see what’s new](https://github.com/codiatorstudio/anbarkhan-releases/releases/latest)**
+
+![پیشخوان جدید انبارخوان ۱.۹.۷ در حالت تیره — AnbarKhan 1.9.7 dashboard in dark mode](assets/anbarkhan-dashboard-v1.9.7.png)
+
+*پیشخوان نسخهٔ ۱.۹.۷ با داده‌های نمونه / Version 1.9.7 dashboard with sample data.*
 
 ## فارسی
 
 انبارخوان نرم‌افزار تجاری انبارداری و فاکتورزنی برای ویندوز است؛ از ثبت کالا و کنترل موجودی تا صدور فاکتور، پیش‌فاکتور و گزارش‌های ماهانه، کارهای روزمره را در محیطی فارسی و راست‌به‌چپ کنار هم قرار می‌دهد.
+
+### تازه‌های نسخهٔ ۱.۹.۷
+
+- پیشخوان جدید با نمودار فروش هفت‌روزه، آخرین اسناد فروش و کالاهای کم‌موجودی
+- ویرایش فاکتورهای آرشیوشده با اصلاح اختلاف موجودی برای کالاهای انباری در فروش قطعی
+- تعریف واحد دلخواه و واحد پیش‌فرض، با ثبت مقدار اعشاری تا سه رقم
+- پشتیبان کامل موجودی، گردش انبار، آرشیو فاکتورها، امور مالی، سربرگ و تنظیمات
+- حالت روشن و تیره، انتخاب رنگ و قلم و میانبرهای قابل تنظیم
 
 ### امکانات اصلی
 
@@ -44,25 +58,9 @@ Windows 10 & 11 · فارسی / RTL · Product version 1.9.4
 
 **این مخزن برای معرفی محصول، مستندات و انتشار بسته‌های نصب است. کد برنامه و ابزارهای صدور لایسنس در این مخزن منتشر نمی‌شوند.**
 
-## Application preview / نمای محیط برنامه
-
-تصاویر رسمی نسخه ویندوز؛ داده‌ها و مبالغ نمایشی هستند و قیمت اشتراک را نشان نمی‌دهند. این تصاویر از گالری رسمی محصول استفاده شده‌اند.
-
-Official Windows application screenshots, also used on the product website. Shown records and amounts are sample data, not subscription prices.
-
-### Inventory / مدیریت موجودی
-
-![AnbarKhan inventory management — مدیریت موجودی](assets/anbarkhan-inventory.webp)
-
-### Invoicing / صدور فاکتور
-
-![AnbarKhan invoicing — صدور فاکتور](assets/anbarkhan-invoicing.webp)
-
-### Finance / مدیریت مالی
-
-![AnbarKhan financial overview — مدیریت مالی](assets/anbarkhan-finance.webp)
-
 ## English
+
+Version 1.9.7 introduced a redesigned sales dashboard, configurable themes and keyboard shortcuts, archived invoice editing with stock adjustments for finalized sales, custom units with decimal quantities, and full backups covering inventory, invoices, finances and settings.
 
 AnbarKhan is commercial inventory management and invoicing software for Windows, designed around a Persian, right-to-left workflow. Manage products, stock, invoices, pro forma invoices and monthly financial records in one desktop application.
 
