@@ -30,7 +30,12 @@ Windows 10 & 11 (x64) · فارسی / RTL
 
 انبارخوان نرم‌افزار تجاری انبارداری و فاکتورزنی برای ویندوز است؛ از ثبت کالا و کنترل موجودی تا صدور فاکتور، پیش‌فاکتور و گزارش‌های ماهانه، کارهای روزمره را در محیطی فارسی و راست‌به‌چپ کنار هم قرار می‌دهد.
 
-### تازه‌های نسخهٔ ۱.۹.۷
+### تازه‌های نسخهٔ ۱.۹.۸
+
+- انبارخوان در پس‌زمینه انتشار نسخهٔ پایدار جدیدتر را بررسی می‌کند و در صورت وجود، دکمهٔ به‌روزرسانی را در نوار بالا نشان می‌دهد.
+- از تنظیمات می‌توانید نسخهٔ جدید را بررسی و دریافت کنید و پیش از نصب، اجرای نصاب را تأیید کنید.
+
+### بازطراحی رابط در نسخهٔ ۱.۹.۷
 
 - پیشخوان جدید با نمودار فروش هفت‌روزه، آخرین اسناد فروش و کالاهای کم‌موجودی
 - ویرایش فاکتورهای آرشیوشده با اصلاح اختلاف موجودی برای کالاهای انباری در فروش قطعی
@@ -59,6 +64,8 @@ Windows 10 & 11 (x64) · فارسی / RTL
 **این مخزن برای معرفی محصول، مستندات و انتشار بسته‌های نصب است. کد برنامه و ابزارهای صدور لایسنس در این مخزن منتشر نمی‌شوند.**
 
 ## English
+
+Version 1.9.8 checks GitHub for newer stable Windows releases and lets you download updates from Settings before confirming installation.
 
 Version 1.9.7 introduced a redesigned sales dashboard, configurable themes and keyboard shortcuts, archived invoice editing with stock adjustments for finalized sales, custom units with decimal quantities, and full backups covering inventory, invoices, finances and settings.
 
